@@ -51,3 +51,17 @@ inline constexpr auto data = [] consteval {
 
     return arr;
 }();
+
+inline constexpr auto merged_data = [] consteval {
+    std::array<char, input_size - newline_count> arr {};
+    auto* it = input;
+    std::ptrdiff_t arr_i {};
+    while (it != input_end) {
+        if (*it == '\n') {
+            ++it;
+            continue;
+        }
+        arr[arr_i++] = *(it++);
+    }
+    return arr;
+}();
