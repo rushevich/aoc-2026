@@ -1,12 +1,6 @@
 #include "day2_common.hpp"
 
 auto solve_part1(const auto& program) -> void {
-    /*
-     * We can use a lookup table that maps current position to an array that gives the distance
-     * traveled to the destination so say we have current = 'r' and dest = 'y' then we can do
-     * lut[current] -> array, then array[dest] = 2 distance travelled
-     */
-
     char current { 'r' };
     long long distance_traveled {};
     for (auto dest : program) {
