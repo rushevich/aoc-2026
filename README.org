@@ -1,0 +1,17 @@
+#+TITLE: AoC 2026 Solutions
+
+Will be doing C++ with interesting twists like optimization, functional programming, or compile time, unless I have the time to try with a different language.
+
+** Day Checklist [4/12]
+- [X] Day 1 :: [[file:day1/day1.cpp][Solution]]
+- [X] Day 2 :: [[file:day2/day2.cpp][Solution]]
+- [X] Day 3 :: [[file:day3/day3.cpp][Solution]]
+- [X] Day 4 :: [[file:day4/day4.cpp][Solution]]
+- [ ] Day 5
+- [ ] Day 6
+- [ ] Day 7
+- [ ] Day 8
+- [ ] Day 9
+- [ ] Day 10
+- [ ] Day 11
+- [ ] Day 12
